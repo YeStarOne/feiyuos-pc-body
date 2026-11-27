@@ -1,10 +1,16 @@
 # 令牌/运行时/隐私——绝不入库
 .eye-token
 *.token
+*.key
+xhy_key*
 *.log
+*.err
+*.out
 notes.jsonl
 notes-*.jsonl
 ledger.jsonl
+_ui_18084_req.log
+_ui_18084.log
 standalone-runtime.json
 FORCE_GO*
 # 桌宠本体与资源（疑似含游戏解包资源，绝不公开）
@@ -17,3 +23,4 @@ package-lock.json
 __pycache__/
 *.pyc
 bin/
+*.bak-*
